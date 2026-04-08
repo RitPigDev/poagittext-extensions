@@ -1,2 +1,2 @@
 # poagittext-extensions
-Extensions repo for poagitText.
+This repository contains all installable poagitText Extensions.
